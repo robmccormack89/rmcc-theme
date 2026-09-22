@@ -13,12 +13,23 @@ class Blocks {
 
   public function __construct() {
     // block stuff
-    add_action('block_categories_all', array($this, 'register_blocks_categories'));
-    add_action('enqueue_block_assets', array($this, 'register_blocks_scripts'));
     add_action('init', array($this, 'register_blocks'));
+    add_action('block_categories_all', array($this, 'register_blocks_categories'));
+    // add_action('enqueue_block_assets', array($this, 'register_blocks_scripts'));
   }
 
   // block stuff
+  public function register_blocks() {
+    // register_block_type(__DIR__ . '/blocks/block/block.json');
+    // register_block_type(__DIR__ . '/blocks/demo/block.json');
+    // register_block_type(__DIR__ . '/blocks/icon/block.json');
+    // register_block_type(__DIR__ . '/blocks/hero-wrap/block.json');
+    // register_block_type(__DIR__ . '/blocks/hero-top/block.json');
+    // register_block_type(__DIR__ . '/blocks/hero-bottom/block.json');
+    // register_block_type(__DIR__ . '/blocks/hero-item/block.json');
+    // register_block_type(__DIR__ . '/blocks/hover/block.json');
+    // register_block_type(__DIR__ . '/blocks/jobs/block.json');
+  }
   public function register_blocks_categories($categories) {
     $categories[] = array(
       'slug'  => 'rmcc',
@@ -54,17 +65,6 @@ class Blocks {
       }
     }
 
-  }
-  public function register_blocks() {
-    // register_block_type(__DIR__ . '/blocks/block/block.json');
-    // register_block_type(__DIR__ . '/blocks/demo/block.json');
-    // register_block_type(__DIR__ . '/blocks/icon/block.json');
-    // register_block_type(__DIR__ . '/blocks/hero-wrap/block.json');
-    // register_block_type(__DIR__ . '/blocks/hero-top/block.json');
-    // register_block_type(__DIR__ . '/blocks/hero-bottom/block.json');
-    // register_block_type(__DIR__ . '/blocks/hero-item/block.json');
-    // register_block_type(__DIR__ . '/blocks/hover/block.json');
-    // register_block_type(__DIR__ . '/blocks/jobs/block.json');
   }
 
 }

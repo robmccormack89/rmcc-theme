@@ -1295,7 +1295,7 @@ button.rmcc-icon:not(:disabled) {
 /* OnClick + Active */
 .rmcc-icon-link:active,
 .rmcc-active > .rmcc-icon-link {
-  color: rgb(89.25, 89.25, 89.25);
+  color: rgb(35%, 35%, 35%);
 }
 
 /*
@@ -1320,14 +1320,14 @@ button.rmcc-icon:not(:disabled) {
 
 /* Hover */
 .rmcc-icon-button:hover {
-  background-color: rgb(235.25, 235.25, 235.25);
+  background-color: rgb(92.2549019608%, 92.2549019608%, 92.2549019608%);
   color: #666;
 }
 
 /* OnClick + Active */
 .rmcc-icon-button:active,
 .rmcc-active > .rmcc-icon-button {
-  background-color: rgb(222.5, 222.5, 222.5);
+  background-color: rgb(87.2549019608%, 87.2549019608%, 87.2549019608%);
   color: #666;
 }
 
@@ -1402,24 +1402,24 @@ a:hover .rmcc-icon-overlay {
 /* Webkit */
 .rmcc-range::-webkit-slider-runnable-track {
   height: 3px;
-  background: rgb(235.25, 235.25, 235.25);
+  background: rgb(92.2549019608%, 92.2549019608%, 92.2549019608%);
   border-radius: 500px;
 }
 
 .rmcc-range:focus::-webkit-slider-runnable-track,
 .rmcc-range:active::-webkit-slider-runnable-track {
-  background: rgb(222.5, 222.5, 222.5);
+  background: rgb(87.2549019608%, 87.2549019608%, 87.2549019608%);
 }
 
 /* Firefox */
 .rmcc-range::-moz-range-track {
   height: 3px;
-  background: rgb(235.25, 235.25, 235.25);
+  background: rgb(92.2549019608%, 92.2549019608%, 92.2549019608%);
   border-radius: 500px;
 }
 
 .rmcc-range:focus::-moz-range-track {
-  background: rgb(222.5, 222.5, 222.5);
+  background: rgb(87.2549019608%, 87.2549019608%, 87.2549019608%);
 }
 
 /*
@@ -1437,7 +1437,7 @@ a:hover .rmcc-icon-overlay {
   width: 15px;
   border-radius: 500px;
   background: #fff;
-  border: 1px solid rgb(203.5, 203.5, 203.5);
+  border: 1px solid rgb(79.8039215686%, 79.8039215686%, 79.8039215686%);
 }
 
 /* Firefox */
@@ -1450,7 +1450,7 @@ a:hover .rmcc-icon-overlay {
   margin-top: -7px;
   border-radius: 500px;
   background: #fff;
-  border: 1px solid rgb(203.5, 203.5, 203.5);
+  border: 1px solid rgb(79.8039215686%, 79.8039215686%, 79.8039215686%);
 }
 
 /* ========================================================================
@@ -1639,8 +1639,7 @@ a:hover .rmcc-icon-overlay {
 .rmcc-select[multiple],
 .rmcc-select[size],
 .rmcc-textarea {
-  padding-top: 6px;
-  padding-bottom: 6px;
+  padding: 6px 10px;
   vertical-align: top;
 }
 
@@ -1817,7 +1816,7 @@ select.rmcc-form-width-xsmall {
   background-color: transparent;
   /* 6 */
   background-size: cover;
-  border: 1px solid rgb(203.5, 203.5, 203.5);
+  border: 1px solid rgb(79.8039215686%, 79.8039215686%, 79.8039215686%);
   transition: 0.2s ease-in-out;
   transition-property: background-color, border;
 }
@@ -1848,7 +1847,7 @@ select.rmcc-form-width-xsmall {
 .rmcc-radio:checked:focus,
 .rmcc-checkbox:checked:focus,
 .rmcc-checkbox:indeterminate:focus {
-  background-color: rgb(13.6875, 109.5, 205.3125);
+  background-color: rgb(5.3676470588%, 42.9411764706%, 80.5147058824%);
 }
 
 /*
@@ -2211,7 +2210,7 @@ select.rmcc-form-width-xsmall {
 .rmcc-button-default.rmcc-active {
   background-color: transparent;
   color: #333;
-  border-color: rgb(152.5, 152.5, 152.5);
+  border-color: rgb(59.8039215686%, 59.8039215686%, 59.8039215686%);
 }
 
 /*
@@ -2225,14 +2224,14 @@ select.rmcc-form-width-xsmall {
 
 /* Hover */
 .rmcc-button-primary:hover {
-  background-color: rgb(15.28125, 122.25, 229.21875);
+  background-color: rgb(5.9926470588%, 47.9411764706%, 89.8897058824%);
   color: #fff;
 }
 
 /* OnClick + Active */
 .rmcc-button-primary:active,
 .rmcc-button-primary.rmcc-active {
-  background-color: rgb(13.6875, 109.5, 205.3125);
+  background-color: rgb(5.3676470588%, 42.9411764706%, 80.5147058824%);
   color: #fff;
 }
 
@@ -2247,14 +2246,14 @@ select.rmcc-form-width-xsmall {
 
 /* Hover */
 .rmcc-button-secondary:hover {
-  background-color: rgb(21.25, 21.25, 21.25);
+  background-color: rgb(8.3333333333%, 8.3333333333%, 8.3333333333%);
   color: #fff;
 }
 
 /* OnClick + Active */
 .rmcc-button-secondary:active,
 .rmcc-button-secondary.rmcc-active {
-  background-color: rgb(8.5, 8.5, 8.5);
+  background-color: rgb(3.3333333333%, 3.3333333333%, 3.3333333333%);
   color: #fff;
 }
 
@@ -2269,14 +2268,14 @@ select.rmcc-form-width-xsmall {
 
 /* Hover */
 .rmcc-button-danger:hover {
-  background-color: rgb(237.9868421053, 56.5131578947, 90.5394736842);
+  background-color: rgb(93.3281733746%, 22.1620227038%, 35.5056759546%);
   color: #fff;
 }
 
 /* OnClick + Active */
 .rmcc-button-danger:active,
 .rmcc-button-danger.rmcc-active {
-  background-color: rgb(235.9736842105, 33.0263157895, 71.0789473684);
+  background-color: rgb(92.5386996904%, 12.951496388%, 27.8740970072%);
   color: #fff;
 }
 
@@ -3105,7 +3104,7 @@ select.rmcc-form-width-xsmall {
  */
 .rmcc-card-overlay {
   --rmcc-inverse: dark;
-  background-color: rgba(255, 255, 255, 0.8);
+  background-color: rgba(255, 255, 255, 0.9);
   color: #666;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
 }
@@ -3115,7 +3114,7 @@ select.rmcc-form-width-xsmall {
 }
 
 .rmcc-card-overlay.rmcc-card-hover:hover {
-  background-color: rgba(255, 255, 255, 0.9);
+  background-color: white;
   box-shadow: 0 14px 25px rgba(0, 0, 0, 0.16);
 }
 
@@ -3399,7 +3398,7 @@ select.rmcc-form-width-xsmall {
  * Primary
  */
 .rmcc-alert-primary {
-  background: rgb(215.625, 234, 252.375);
+  background: rgb(84.5588235294%, 91.7647058824%, 98.9705882353%);
   color: #1e87f0;
 }
 
@@ -3407,7 +3406,7 @@ select.rmcc-form-width-xsmall {
  * Success
  */
 .rmcc-alert-success {
-  background: rgb(236.55, 250.95, 245.55);
+  background: rgb(92.7647058824%, 98.4117647059%, 96.2941176471%);
   color: #32d296;
 }
 
@@ -3415,7 +3414,7 @@ select.rmcc-form-width-xsmall {
  * Warning
  */
 .rmcc-alert-warning {
-  background: rgb(254.5, 245.5, 238.5);
+  background: rgb(99.8039215686%, 96.2745098039%, 93.5294117647%);
   color: #faa05a;
 }
 
@@ -3423,7 +3422,7 @@ select.rmcc-form-width-xsmall {
  * Danger
  */
 .rmcc-alert-danger {
-  background: rgb(254.0526315789, 243.9473684211, 245.8421052632);
+  background: rgb(99.6284829721%, 95.6656346749%, 96.4086687307%);
   color: #f0506e;
 }
 
@@ -3568,7 +3567,7 @@ select.rmcc-form-width-xsmall {
  */
 .rmcc-overlay-default {
   --rmcc-inverse: dark;
-  background: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.9);
 }
 
 /*
@@ -3576,7 +3575,7 @@ select.rmcc-form-width-xsmall {
  */
 .rmcc-overlay-primary {
   --rmcc-inverse: light;
-  background: rgba(34, 34, 34, 0.8);
+  background: rgba(34, 34, 34, 0.9);
 }
 
 /* ========================================================================
@@ -4008,46 +4007,12 @@ select.rmcc-form-width-xsmall {
   list-style: none;
 }
 
-/* Item
- ========================================================================== */
-.rmcc-accordion > :nth-child(n+2) {
-  margin-top: 20px;
-}
-
-/* Title
- ========================================================================== */
 .rmcc-accordion-title {
   display: block;
-  font-size: 1.25rem;
-  line-height: 1.4;
-  color: #333;
-  overflow: hidden;
-}
-.rmcc-accordion-title::before {
-  content: "";
-  width: 1.4em;
-  height: 1.4em;
-  margin-left: 10px;
-  float: right;
-  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2013%2013%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%20%20%20%20%3Crect%20fill%3D%22%23666%22%20width%3D%2213%22%20height%3D%221%22%20x%3D%220%22%20y%3D%226%22%20%2F%3E%0A%20%20%20%20%3Crect%20fill%3D%22%23666%22%20width%3D%221%22%20height%3D%2213%22%20x%3D%226%22%20y%3D%220%22%20%2F%3E%0A%3C%2Fsvg%3E");
-  background-repeat: no-repeat;
-  background-position: 50% 50%;
-}
-.rmcc-open > .rmcc-accordion-title::before {
-  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2013%2013%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%20%20%20%20%3Crect%20fill%3D%22%23666%22%20width%3D%2213%22%20height%3D%221%22%20x%3D%220%22%20y%3D%226%22%20%2F%3E%0A%3C%2Fsvg%3E");
 }
 
-/* Hover */
-.rmcc-accordion-title:hover {
-  color: #666;
-  text-decoration: none;
-}
-
-/* Content
- ========================================================================== */
 .rmcc-accordion-content {
   display: flow-root;
-  margin-top: 20px;
 }
 
 /*
@@ -4055,6 +4020,59 @@ select.rmcc-form-width-xsmall {
  */
 .rmcc-accordion-content > :last-child {
   margin-bottom: 0;
+}
+
+/* Default modifier
+ ========================================================================== */
+/*
+ * Item
+ */
+.rmcc-accordion-default > :nth-child(n+2) {
+  margin-top: 20px;
+}
+
+/* Active */
+/*
+ * Title
+ */
+/*
+* 1. Center content vertically, e.g. an icon
+* 2. Imitate white space gap when using flexbox
+* 3. Reset link
+ */
+.rmcc-accordion-default .rmcc-accordion-title {
+  /* 1 */
+  display: flex;
+  align-items: center;
+  /* 2 */
+  column-gap: 15px;
+  /* 3 */
+  font-size: 1.25rem;
+  line-height: 1.4;
+  color: #333;
+}
+
+/* Hover */
+.rmcc-accordion-default .rmcc-accordion-title:hover {
+  color: #666;
+  text-decoration: none;
+}
+
+/* Active */
+/*
+ * Icon
+ */
+.rmcc-accordion-default .rmcc-accordion-icon {
+  flex: none;
+  margin-left: auto;
+  color: #666;
+}
+
+/*
+ * Content
+ */
+.rmcc-accordion-default .rmcc-accordion-content {
+  margin-top: 20px;
 }
 
 /* ========================================================================
@@ -4493,6 +4511,13 @@ select.rmcc-form-width-xsmall {
   display: none;
 }
 
+/*
+ * Reset animations on hidden slides so the Ken Burns effect restarts in Safari.
+ */
+.rmcc-slideshow-items > :not(.rmcc-active) [class*=rmcc-animation-] {
+  animation-name: none;
+}
+
 /* ========================================================================
    Component: Slider
  ========================================================================== */
@@ -4507,22 +4532,26 @@ select.rmcc-form-width-xsmall {
 /* Container
  ========================================================================== */
 /*
- * 1. Clip child elements
- * 2. Prevent accidental scrolling through elements in slide getting focused
+ * 1. Fallback for Safari 15 and older
+ * 2. Clip child elements
+ *    `clip` prevents accidental scrolling through elements in slide getting focused
+ *    `clip` also works in only one direction
  */
 .rmcc-slider-container {
   /* 1 */
-  overflow: hidden;
+  overflow-x: hidden;
   /* 2 */
-  overflow: clip;
+  overflow-x: clip;
 }
 
 /*
  * Widen container to prevent box-shadows from clipping, `large-box-shadow`
  */
 .rmcc-slider-container-offset {
-  margin: -11px -25px -39px -25px;
-  padding: 11px 25px 39px 25px;
+  margin-left: -25px;
+  margin-right: -25px;
+  padding-left: 25px;
+  padding-right: 25px;
 }
 
 /* Items
@@ -5801,6 +5830,7 @@ ul.rmcc-nav-sub {
 /* Parent icon
  ========================================================================== */
 .rmcc-nav-parent-icon {
+  flex: none;
   margin-left: auto;
   transition: transform 0.3s ease-out;
 }
@@ -6788,7 +6818,7 @@ ul.rmcc-nav-sub {
   /* 2 */
   align-items: center;
   /* 3 */
-  margin-left: 0;
+  margin-left: -0;
   /* 4 */
   padding: 0;
   list-style: none;
@@ -7367,8 +7397,7 @@ ul.rmcc-nav-sub {
 }
 
 .rmcc-lightbox-items-fit > * > :not(iframe) {
-  width: auto;
-  height: auto;
+  object-fit: contain;
 }
 
 /* Zoom Cursor */
@@ -9355,6 +9384,7 @@ iframe[data-rmcc-cover] {
  * Overflow fade
  * 1. Overflow
  * 2. Mask
+ * 3. Hide scrollbar
  */
 @property --rmcc-overflow-fade-start-opacity {
   syntax: "<number>";
@@ -9383,16 +9413,13 @@ iframe[data-rmcc-cover] {
   -ms-overflow-style: -ms-autohiding-scrollbar;
   /* 2 */
   mask-image: linear-gradient(to var(--rmcc-overflow-fade-direction), rgba(0, 0, 0, var(--rmcc-overflow-fade-start-opacity)), #000 100px, #000 calc(100% - 100px), rgba(0, 0, 0, var(--rmcc-overflow-fade-end-opacity)));
+  /* 3 */
+  scrollbar-width: none;
 }
 
 .rmcc-overflow-fade-horizontal > *,
 .rmcc-overflow-fade-vertical > * {
   min-width: max-content;
-}
-
-.rmcc-overflow-fade-horizontal::-webkit-scrollbar,
-.rmcc-overflow-fade-vertical::-webkit-scrollbar {
-  display: none;
 }
 
 /* Box Sizing
@@ -9474,6 +9501,7 @@ iframe[data-rmcc-cover] {
 .rmcc-preserve-width svg,
 .rmcc-preserve-width video {
   max-width: none;
+  object-fit: fill;
 }
 
 /*
@@ -11215,11 +11243,14 @@ iframe[data-rmcc-cover] {
  * `rmcc-light` is for light colors on dark backgrounds
  * `rmcc-dark` is or dark colors on light backgrounds
  */
-.rmcc-light .rmcc-accordion-title::before, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-accordion-title::before, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-accordion-title::before, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-accordion-title::before, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-accordion-title::before, .rmcc-card-primary.rmcc-card-body .rmcc-accordion-title::before, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-accordion-title::before, .rmcc-card-secondary.rmcc-card-body .rmcc-accordion-title::before, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-accordion-title::before, .rmcc-overlay-primary .rmcc-accordion-title::before, .rmcc-offcanvas-bar .rmcc-accordion-title::before {
-  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2013%2013%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%20%20%20%20%3Crect%20fill%3D%22rgba(255, 255, 255, 0.7)%22%20width%3D%2213%22%20height%3D%221%22%20x%3D%220%22%20y%3D%226%22%20%2F%3E%0A%20%20%20%20%3Crect%20fill%3D%22rgba(255, 255, 255, 0.7)%22%20width%3D%221%22%20height%3D%2213%22%20x%3D%226%22%20y%3D%220%22%20%2F%3E%0A%3C%2Fsvg%3E");
+.rmcc-light .rmcc-accordion-default .rmcc-accordion-title, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-title, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-title, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-title, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-title, .rmcc-card-primary.rmcc-card-body .rmcc-accordion-default .rmcc-accordion-title, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-accordion-default .rmcc-accordion-title, .rmcc-card-secondary.rmcc-card-body .rmcc-accordion-default .rmcc-accordion-title, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-accordion-default .rmcc-accordion-title, .rmcc-overlay-primary .rmcc-accordion-default .rmcc-accordion-title, .rmcc-offcanvas-bar .rmcc-accordion-default .rmcc-accordion-title {
+  color: #fff;
 }
-.rmcc-light .rmcc-open > .rmcc-accordion-title::before, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-open > .rmcc-accordion-title::before, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-open > .rmcc-accordion-title::before, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-open > .rmcc-accordion-title::before, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-open > .rmcc-accordion-title::before, .rmcc-card-primary.rmcc-card-body .rmcc-open > .rmcc-accordion-title::before, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-open > .rmcc-accordion-title::before, .rmcc-card-secondary.rmcc-card-body .rmcc-open > .rmcc-accordion-title::before, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-open > .rmcc-accordion-title::before, .rmcc-overlay-primary .rmcc-open > .rmcc-accordion-title::before, .rmcc-offcanvas-bar .rmcc-open > .rmcc-accordion-title::before {
-  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2013%2013%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%20%20%20%20%3Crect%20fill%3D%22rgba(255, 255, 255, 0.7)%22%20width%3D%2213%22%20height%3D%221%22%20x%3D%220%22%20y%3D%226%22%20%2F%3E%0A%3C%2Fsvg%3E");
+.rmcc-light .rmcc-accordion-default .rmcc-accordion-title:hover, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-title:hover, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-title:hover, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-title:hover, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-title:hover, .rmcc-card-primary.rmcc-card-body .rmcc-accordion-default .rmcc-accordion-title:hover, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-accordion-default .rmcc-accordion-title:hover, .rmcc-card-secondary.rmcc-card-body .rmcc-accordion-default .rmcc-accordion-title:hover, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-accordion-default .rmcc-accordion-title:hover, .rmcc-overlay-primary .rmcc-accordion-default .rmcc-accordion-title:hover, .rmcc-offcanvas-bar .rmcc-accordion-default .rmcc-accordion-title:hover {
+  color: rgba(255, 255, 255, 0.7);
+}
+.rmcc-light .rmcc-accordion-default .rmcc-accordion-icon, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-icon, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-icon, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-icon, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-accordion-default .rmcc-accordion-icon, .rmcc-card-primary.rmcc-card-body .rmcc-accordion-default .rmcc-accordion-icon, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-accordion-default .rmcc-accordion-icon, .rmcc-card-secondary.rmcc-card-body .rmcc-accordion-default .rmcc-accordion-icon, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-accordion-default .rmcc-accordion-icon, .rmcc-overlay-primary .rmcc-accordion-default .rmcc-accordion-icon, .rmcc-offcanvas-bar .rmcc-accordion-default .rmcc-accordion-icon {
+  color: rgba(255, 255, 255, 0.7);
 }
 .rmcc-light .rmcc-article-meta, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-article-meta, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-article-meta, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-article-meta, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-article-meta, .rmcc-card-primary.rmcc-card-body .rmcc-article-meta, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-article-meta, .rmcc-card-secondary.rmcc-card-body .rmcc-article-meta, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-article-meta, .rmcc-overlay-primary .rmcc-article-meta, .rmcc-offcanvas-bar .rmcc-article-meta {
   color: rgba(255, 255, 255, 0.5);
@@ -11478,7 +11509,7 @@ iframe[data-rmcc-cover] {
   color: #666;
 }
 .rmcc-light .rmcc-button-primary:hover, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-button-primary:hover, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-button-primary:hover, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-button-primary:hover, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-button-primary:hover, .rmcc-card-primary.rmcc-card-body .rmcc-button-primary:hover, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-button-primary:hover, .rmcc-card-secondary.rmcc-card-body .rmcc-button-primary:hover, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-button-primary:hover, .rmcc-overlay-primary .rmcc-button-primary:hover, .rmcc-offcanvas-bar .rmcc-button-primary:hover {
-  background-color: rgb(242.25, 242.25, 242.25);
+  background-color: rgb(95%, 95%, 95%);
   color: #666;
 }
 .rmcc-light .rmcc-button-primary:active, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-button-primary:active, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-button-primary:active, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-button-primary:active, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-button-primary:active, .rmcc-card-primary.rmcc-card-body .rmcc-button-primary:active, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-button-primary:active, .rmcc-card-secondary.rmcc-card-body .rmcc-button-primary:active, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-button-primary:active, .rmcc-overlay-primary .rmcc-button-primary:active, .rmcc-offcanvas-bar .rmcc-button-primary:active,
@@ -11493,7 +11524,7 @@ iframe[data-rmcc-cover] {
 .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-button-primary.rmcc-active,
 .rmcc-overlay-primary .rmcc-button-primary.rmcc-active,
 .rmcc-offcanvas-bar .rmcc-button-primary.rmcc-active {
-  background-color: rgb(229.5, 229.5, 229.5);
+  background-color: rgb(90%, 90%, 90%);
   color: #666;
 }
 .rmcc-light .rmcc-button-secondary, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-button-secondary, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-button-secondary, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-button-secondary, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-button-secondary, .rmcc-card-primary.rmcc-card-body .rmcc-button-secondary, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-button-secondary, .rmcc-card-secondary.rmcc-card-body .rmcc-button-secondary, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-button-secondary, .rmcc-overlay-primary .rmcc-button-secondary, .rmcc-offcanvas-bar .rmcc-button-secondary {
@@ -11501,7 +11532,7 @@ iframe[data-rmcc-cover] {
   color: #666;
 }
 .rmcc-light .rmcc-button-secondary:hover, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-button-secondary:hover, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-button-secondary:hover, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-button-secondary:hover, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-button-secondary:hover, .rmcc-card-primary.rmcc-card-body .rmcc-button-secondary:hover, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-button-secondary:hover, .rmcc-card-secondary.rmcc-card-body .rmcc-button-secondary:hover, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-button-secondary:hover, .rmcc-overlay-primary .rmcc-button-secondary:hover, .rmcc-offcanvas-bar .rmcc-button-secondary:hover {
-  background-color: rgb(242.25, 242.25, 242.25);
+  background-color: rgb(95%, 95%, 95%);
   color: #666;
 }
 .rmcc-light .rmcc-button-secondary:active, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-button-secondary:active, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-button-secondary:active, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-button-secondary:active, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-button-secondary:active, .rmcc-card-primary.rmcc-card-body .rmcc-button-secondary:active, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-button-secondary:active, .rmcc-card-secondary.rmcc-card-body .rmcc-button-secondary:active, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-button-secondary:active, .rmcc-overlay-primary .rmcc-button-secondary:active, .rmcc-offcanvas-bar .rmcc-button-secondary:active,
@@ -11516,7 +11547,7 @@ iframe[data-rmcc-cover] {
 .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-button-secondary.rmcc-active,
 .rmcc-overlay-primary .rmcc-button-secondary.rmcc-active,
 .rmcc-offcanvas-bar .rmcc-button-secondary.rmcc-active {
-  background-color: rgb(229.5, 229.5, 229.5);
+  background-color: rgb(90%, 90%, 90%);
   color: #666;
 }
 .rmcc-light .rmcc-button-text, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-button-text, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-button-text, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-button-text, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-button-text, .rmcc-card-primary.rmcc-card-body .rmcc-button-text, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-button-text, .rmcc-card-secondary.rmcc-card-body .rmcc-button-text, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-button-text, .rmcc-overlay-primary .rmcc-button-text, .rmcc-offcanvas-bar .rmcc-button-text {
@@ -11593,7 +11624,7 @@ iframe[data-rmcc-cover] {
   /* Webkit */
 }
 .rmcc-light .rmcc-range::-webkit-slider-runnable-track, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-range::-webkit-slider-runnable-track, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-range::-webkit-slider-runnable-track, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-range::-webkit-slider-runnable-track, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-range::-webkit-slider-runnable-track, .rmcc-card-primary.rmcc-card-body .rmcc-range::-webkit-slider-runnable-track, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-range::-webkit-slider-runnable-track, .rmcc-card-secondary.rmcc-card-body .rmcc-range::-webkit-slider-runnable-track, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-range::-webkit-slider-runnable-track, .rmcc-overlay-primary .rmcc-range::-webkit-slider-runnable-track, .rmcc-offcanvas-bar .rmcc-range::-webkit-slider-runnable-track {
-  background: rgba(242.25, 242.25, 242.25, 0.1);
+  background: rgba(95%, 95%, 95%, 0.1);
 }
 .rmcc-light .rmcc-range:focus::-webkit-slider-runnable-track, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-range:focus::-webkit-slider-runnable-track, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-range:focus::-webkit-slider-runnable-track, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-range:focus::-webkit-slider-runnable-track, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-range:focus::-webkit-slider-runnable-track, .rmcc-card-primary.rmcc-card-body .rmcc-range:focus::-webkit-slider-runnable-track, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-range:focus::-webkit-slider-runnable-track, .rmcc-card-secondary.rmcc-card-body .rmcc-range:focus::-webkit-slider-runnable-track, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-range:focus::-webkit-slider-runnable-track, .rmcc-overlay-primary .rmcc-range:focus::-webkit-slider-runnable-track, .rmcc-offcanvas-bar .rmcc-range:focus::-webkit-slider-runnable-track,
 .rmcc-light .rmcc-range:active::-webkit-slider-runnable-track,
@@ -11607,30 +11638,30 @@ iframe[data-rmcc-cover] {
 .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-range:active::-webkit-slider-runnable-track,
 .rmcc-overlay-primary .rmcc-range:active::-webkit-slider-runnable-track,
 .rmcc-offcanvas-bar .rmcc-range:active::-webkit-slider-runnable-track {
-  background: rgba(242.25, 242.25, 242.25, 0.15);
+  background: rgba(95%, 95%, 95%, 0.15);
 }
 .rmcc-light, .rmcc-section-primary:not(.rmcc-preserve-color), .rmcc-section-secondary:not(.rmcc-preserve-color), .rmcc-tile-primary:not(.rmcc-preserve-color), .rmcc-tile-secondary:not(.rmcc-preserve-color), .rmcc-card-primary.rmcc-card-body, .rmcc-card-primary > :not([class*=rmcc-card-media]), .rmcc-card-secondary.rmcc-card-body, .rmcc-card-secondary > :not([class*=rmcc-card-media]), .rmcc-overlay-primary, .rmcc-offcanvas-bar {
   /* Firefox */
 }
 .rmcc-light .rmcc-range::-moz-range-track, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-range::-moz-range-track, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-range::-moz-range-track, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-range::-moz-range-track, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-range::-moz-range-track, .rmcc-card-primary.rmcc-card-body .rmcc-range::-moz-range-track, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-range::-moz-range-track, .rmcc-card-secondary.rmcc-card-body .rmcc-range::-moz-range-track, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-range::-moz-range-track, .rmcc-overlay-primary .rmcc-range::-moz-range-track, .rmcc-offcanvas-bar .rmcc-range::-moz-range-track {
-  background: rgba(242.25, 242.25, 242.25, 0.1);
+  background: rgba(95%, 95%, 95%, 0.1);
 }
 .rmcc-light .rmcc-range:focus::-moz-range-track, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-range:focus::-moz-range-track, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-range:focus::-moz-range-track, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-range:focus::-moz-range-track, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-range:focus::-moz-range-track, .rmcc-card-primary.rmcc-card-body .rmcc-range:focus::-moz-range-track, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-range:focus::-moz-range-track, .rmcc-card-secondary.rmcc-card-body .rmcc-range:focus::-moz-range-track, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-range:focus::-moz-range-track, .rmcc-overlay-primary .rmcc-range:focus::-moz-range-track, .rmcc-offcanvas-bar .rmcc-range:focus::-moz-range-track {
-  background: rgba(242.25, 242.25, 242.25, 0.15);
+  background: rgba(95%, 95%, 95%, 0.15);
 }
 .rmcc-light, .rmcc-section-primary:not(.rmcc-preserve-color), .rmcc-section-secondary:not(.rmcc-preserve-color), .rmcc-tile-primary:not(.rmcc-preserve-color), .rmcc-tile-secondary:not(.rmcc-preserve-color), .rmcc-card-primary.rmcc-card-body, .rmcc-card-primary > :not([class*=rmcc-card-media]), .rmcc-card-secondary.rmcc-card-body, .rmcc-card-secondary > :not([class*=rmcc-card-media]), .rmcc-overlay-primary, .rmcc-offcanvas-bar {
   /* Webkit */
 }
 .rmcc-light .rmcc-range::-webkit-slider-thumb, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-range::-webkit-slider-thumb, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-range::-webkit-slider-thumb, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-range::-webkit-slider-thumb, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-range::-webkit-slider-thumb, .rmcc-card-primary.rmcc-card-body .rmcc-range::-webkit-slider-thumb, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-range::-webkit-slider-thumb, .rmcc-card-secondary.rmcc-card-body .rmcc-range::-webkit-slider-thumb, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-range::-webkit-slider-thumb, .rmcc-overlay-primary .rmcc-range::-webkit-slider-thumb, .rmcc-offcanvas-bar .rmcc-range::-webkit-slider-thumb {
-  background: rgb(127.5, 127.5, 127.5);
-  border-color: rgb(229.5, 229.5, 229.5);
+  background: rgb(50%, 50%, 50%);
+  border-color: rgb(90%, 90%, 90%);
 }
 .rmcc-light, .rmcc-section-primary:not(.rmcc-preserve-color), .rmcc-section-secondary:not(.rmcc-preserve-color), .rmcc-tile-primary:not(.rmcc-preserve-color), .rmcc-tile-secondary:not(.rmcc-preserve-color), .rmcc-card-primary.rmcc-card-body, .rmcc-card-primary > :not([class*=rmcc-card-media]), .rmcc-card-secondary.rmcc-card-body, .rmcc-card-secondary > :not([class*=rmcc-card-media]), .rmcc-overlay-primary, .rmcc-offcanvas-bar {
   /* Firefox */
 }
 .rmcc-light .rmcc-range::-moz-range-thumb, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-range::-moz-range-thumb, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-range::-moz-range-thumb, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-range::-moz-range-thumb, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-range::-moz-range-thumb, .rmcc-card-primary.rmcc-card-body .rmcc-range::-moz-range-thumb, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-range::-moz-range-thumb, .rmcc-card-secondary.rmcc-card-body .rmcc-range::-moz-range-thumb, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-range::-moz-range-thumb, .rmcc-overlay-primary .rmcc-range::-moz-range-thumb, .rmcc-offcanvas-bar .rmcc-range::-moz-range-thumb {
-  background: rgb(127.5, 127.5, 127.5);
-  border-color: rgb(229.5, 229.5, 229.5);
+  background: rgb(50%, 50%, 50%);
+  border-color: rgb(90%, 90%, 90%);
 }
 .rmcc-light .rmcc-input, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-input, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-input, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-input, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-input, .rmcc-card-primary.rmcc-card-body .rmcc-input, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-input, .rmcc-card-secondary.rmcc-card-body .rmcc-input, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-input, .rmcc-overlay-primary .rmcc-input, .rmcc-offcanvas-bar .rmcc-input,
 .rmcc-light .rmcc-select,
@@ -12277,7 +12308,7 @@ iframe[data-rmcc-cover] {
   border-bottom-color: rgba(255, 255, 255, 0.2);
 }
 .rmcc-light .rmcc-text-lead, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-text-lead, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-text-lead, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-text-lead, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-text-lead, .rmcc-card-primary.rmcc-card-body .rmcc-text-lead, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-text-lead, .rmcc-card-secondary.rmcc-card-body .rmcc-text-lead, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-text-lead, .rmcc-overlay-primary .rmcc-text-lead, .rmcc-offcanvas-bar .rmcc-text-lead {
-  color: rgba(255, 255, 255, 0.7);
+  color: #fff;
 }
 .rmcc-light .rmcc-text-meta, .rmcc-section-primary:not(.rmcc-preserve-color) .rmcc-text-meta, .rmcc-section-secondary:not(.rmcc-preserve-color) .rmcc-text-meta, .rmcc-tile-primary:not(.rmcc-preserve-color) .rmcc-text-meta, .rmcc-tile-secondary:not(.rmcc-preserve-color) .rmcc-text-meta, .rmcc-card-primary.rmcc-card-body .rmcc-text-meta, .rmcc-card-primary > :not([class*=rmcc-card-media]) .rmcc-text-meta, .rmcc-card-secondary.rmcc-card-body .rmcc-text-meta, .rmcc-card-secondary > :not([class*=rmcc-card-media]) .rmcc-text-meta, .rmcc-overlay-primary .rmcc-text-meta, .rmcc-offcanvas-bar .rmcc-text-meta {
   color: rgba(255, 255, 255, 0.5);
@@ -12432,19 +12463,19 @@ iframe[data-rmcc-cover] {
 }
 
 .primary-overlay-hover:hover:after {
-  background-color: rgba(34, 34, 34, 0.8);
+  background-color: rgba(34, 34, 34, 0.9);
 }
 
 .default-overlay-hover:hover:after {
-  background-color: rgba(255, 255, 255, 0.8);
+  background-color: rgba(255, 255, 255, 0.9);
 }
 
 .primary-overlay:after {
-  background-color: rgba(34, 34, 34, 0.8);
+  background-color: rgba(34, 34, 34, 0.9);
 }
 
 .default-overlay:after {
-  background-color: rgba(255, 255, 255, 0.8);
+  background-color: rgba(255, 255, 255, 0.9);
 }
 
 .rmcc-overlay-faint {
@@ -12706,7 +12737,7 @@ iframe[data-rmcc-cover] {
 .quickloader::after {
   content: "";
   position: absolute;
-  background-color: rgba(255, 255, 255, 0.8);
+  background-color: rgba(255, 255, 255, 0.9);
   top: 0;
   left: 0;
   width: 100%;
@@ -12972,16 +13003,4 @@ iframe[data-rmcc-cover] {
 
 .width-49 {
   width: 49%;
-}
-
-.dotted-subs > :not(:first-child) {
-  margin-left: 20px;
-}
-
-.dotted-subs > :not(:last-child)::after {
-  content: "•";
-  display: inline-block;
-  position: absolute;
-  margin-left: 5px;
-  font-weight: 700;
 }

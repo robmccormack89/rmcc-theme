@@ -39,3 +39,8 @@ a.dont-underline:hover, a.dont-underline:focus,
   margin-left: auto !important;
   margin-right: auto !important;
 }
+
+.site-header .rmcc-navbar-nav>li>a {
+  text-transform: capitalize;
+  font-size: 1rem;
+}

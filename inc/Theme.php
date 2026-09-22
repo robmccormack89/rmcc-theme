@@ -303,6 +303,7 @@ class Theme extends Timber {
     load_textdomain('rmcc-theme', get_template_directory() . '/languages/en_GB.mo');
 
     // allow icon for yoast breads
+    if (yoast_breadcrumb_enabled()) add_filter('wpseo_breadcrumb_separator', 'filter_wpseo_breadcrumb_separator', 10, 1);
 
     // post comments
     if (!$this->configs['enable_post_comments']) add_filter('comments_array', 'disable_comments_hide_existing_comments', 10, 2);
@@ -370,10 +371,11 @@ class Theme extends Timber {
       get_template_directory_uri() . '/public/css/rmcc.min.css'
     );
 
-    wp_enqueue_style(
-      'kcg',
-      get_template_directory_uri() . '/public/css/kcg.css'
-    );
+    // kcg css
+    // wp_enqueue_style(
+    //   'kcg',
+    //   get_template_directory_uri() . '/public/css/kcg.css'
+    // );
 
     // rmcc (uikit) js
     wp_enqueue_script(
