@@ -35,7 +35,7 @@
       <a class="rmcc-button rmcc-button-small rmcc-button-default rmcc-text-capitalize" href rmcc-toggle="target: #comment-reply-box{{ comment.id|e('esc_html') }}; animation: rmcc-animation-fade">{{ _x('Reply', 'Single: comments', 'rmcc-theme')|e('esc_html') }}</a>
       <div id="comment-reply-box{{ comment.id }}" class="rmcc-margin-top" hidden>
         <h3 class="rmcc-h4">{{ _x('Reply to', 'Single: comments', 'rmcc-theme')|e('esc_html') }} {{ comment.author.name|e('esc_html') }}</h3>
-        {% include "single/comments/form.twig" %}
+        {% include "single/comment-form.twig" %}
       </div>
     {% endif %}
 

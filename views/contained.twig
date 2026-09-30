@@ -1,16 +1,17 @@
 {% extends 'single.twig' %}
 
 {% block header %}
+  {{ parent() }}
 {% endblock %}
 
 {% block main %}
-  <article id="{{ post.id|e('esc_html') }}" class="{{ post.class|e('esc_html') }}" data-template="blank.twig">
+  <article id="{{ post.id|e('esc_html') }}" class="{{ post.class|e('esc_html') }}" data-template="contained.twig">
     
     {% block single_header %}
     {% endblock %}
     
     {% block single_content %}
-      <div class="single-content">
+      <div class="single-content rmcc-background-default rmcc-section rmcc-section-small">
         {% block single_content_editor %}
           {{ parent() }}
         {% endblock %}
@@ -24,4 +25,5 @@
 {% endblock %}
 
 {% block footer %}
+  {{ parent() }}
 {% endblock %}

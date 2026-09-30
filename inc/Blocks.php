@@ -20,15 +20,15 @@ class Blocks {
 
   // block stuff
   public function register_blocks() {
-    // register_block_type(__DIR__ . '/blocks/block/block.json');
-    // register_block_type(__DIR__ . '/blocks/demo/block.json');
-    // register_block_type(__DIR__ . '/blocks/icon/block.json');
-    // register_block_type(__DIR__ . '/blocks/hero-wrap/block.json');
-    // register_block_type(__DIR__ . '/blocks/hero-top/block.json');
-    // register_block_type(__DIR__ . '/blocks/hero-bottom/block.json');
-    // register_block_type(__DIR__ . '/blocks/hero-item/block.json');
-    // register_block_type(__DIR__ . '/blocks/hover/block.json');
-    // register_block_type(__DIR__ . '/blocks/jobs/block.json');
+    register_block_type(__DIR__ . '/blocks/block/block.json');
+    register_block_type(__DIR__ . '/blocks/demo/block.json');
+    register_block_type(__DIR__ . '/blocks/icon/block.json');
+    register_block_type(__DIR__ . '/blocks/hero-wrap/block.json');
+    register_block_type(__DIR__ . '/blocks/hero-top/block.json');
+    register_block_type(__DIR__ . '/blocks/hero-bottom/block.json');
+    register_block_type(__DIR__ . '/blocks/hero-item/block.json');
+    register_block_type(__DIR__ . '/blocks/hover/block.json');
+    register_block_type(__DIR__ . '/blocks/jobs/block.json');
   }
   public function register_blocks_categories($categories) {
     $categories[] = array(

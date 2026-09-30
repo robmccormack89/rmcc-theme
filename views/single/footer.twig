@@ -17,7 +17,7 @@
           </li>
         {% endif %}
       {% endblock %}
-
+      
       {% block single_pagination %}
         {% if configs.enable_post_paging and (post.next or post.prev) %}
           <li class="single-pagination">
@@ -25,7 +25,7 @@
           </li>
         {% endif %}
       {% endblock %}
-    
+
       {% block single_comments %}
         {% if fn('comments_open') and configs.enable_post_comments and ((post.comments|length > 0) or fn('is_user_logged_in')) %}
           <li class="single-comments">
@@ -33,7 +33,7 @@
           </li>
         {% endif %}
       {% endblock %}
-    
+
     </ul>
   </footer>
 {% endif %}

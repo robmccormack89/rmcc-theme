@@ -7,7 +7,7 @@ class Demo extends Block {
   public $demo;
 
   public function __construct($block) {
-    parent::__construct($block); // inherit construc of parent class
+    parent::__construct($block); // inherit construct of parent class
     $this->demo = $this->block_demo($block);
   }
 
