@@ -19,6 +19,7 @@ class Icon extends Block {
     $fields  = [];
 
     if(get_field('icon')) $fields['icon'] = get_field('icon');
+    if(get_field('size')) $fields['size'] = get_field('size');
 
     return $fields;
   }

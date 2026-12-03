@@ -48,14 +48,14 @@ if($configs['hide_acf_menus'] && (!file_exists(WP_PLUGIN_DIR . '/advanced-custom
 function local_json_save_point( $path ) {
   return get_stylesheet_directory() . '/inc/acf-json';
 }
-// add_filter('acf/settings/save_json', 'local_json_save_point');
+add_filter('acf/settings/save_json', 'local_json_save_point');
 
 function local_json_load_point( $paths ) {
   unset($paths[0]); // Remove the original path (optional).
   $paths[] = get_stylesheet_directory() . '/inc/acf-json'; // Append the new path
   return $paths;    
 }
-// add_filter( 'acf/settings/load_json', 'local_json_load_point' );
+add_filter( 'acf/settings/load_json', 'local_json_load_point' );
 
 // blocks
 if(class_exists('ACF')) new Rmcc\Blocks;

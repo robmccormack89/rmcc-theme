@@ -43,6 +43,6 @@ ACF
 */
 
 $configs['enable_acf'] = true;
-$configs['hide_acf_menus'] = true;
+$configs['hide_acf_menus'] = false;
 
 return $configs;
