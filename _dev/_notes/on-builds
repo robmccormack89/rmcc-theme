@@ -1,13 +1,30 @@
 builds
 
   - build custom uikit from scss with 'gulp style'
+
   - place built css into dist/css
+
   - place all js (including components) from uikit/dist/js into dist/js
+
   - prefix built css as 'rmcc' with 'node build/prefix'
+
   - scope built css as 'rmcc-wrap' with 'node build/scope -s "rmcc-wrap"' (this step only applies to css as scoping doesnt affect js)
+
   - if prefixed, js components will be available @ 'rmccUIkit'
+
   - if scoped, dont forget to set UIkit.container (or prefixed rmccUIkit.container) to your scope wrapper e.g: 'rmcc-wrap' BEFORE the closing body tag
+  
   - if scoped, in your built css, dont forget to strip out 'charset "UTF-8";' from inside the scoped wrapper at the top of the css file, and place at top on its own
+
+
+
+  - prefixing js 
+
+  - get uikit js from uikit's dist folder, not the src folder!
+
+  - place uikit-core.js, uikit-icons.js & uikit.js (and componenets folder) into my dist/js
+
+
 
 todo: 
 
@@ -18,3 +35,4 @@ todo:
   - selective prebuild components can be used alongside uikit-core.js (this saves space when you know what components you want!)
 
   - combining uikit-icons.js and selective components js alongside uikit-core.js, in the same file, works properly! this method can now be used to package the main & icons all together into the one file, and include only selective components along with it, therby saving lots of KBs! awesome!
+
